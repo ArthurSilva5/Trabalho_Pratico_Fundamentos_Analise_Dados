@@ -4,7 +4,7 @@ Projeto prático da disciplina de Fundamentos de Análise de Dados utilizando o 
 
 ## Executar direto no navegador (sem instalar nada)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ArthurSilva5/Trabalho_Pratico_Fundamentos_Analise_Dados/blob/main/NOME_DO_NOTEBOOK.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ArthurSilva5/Trabalho_Pratico_Fundamentos_Analise_Dados/blob/main/analise_avc.ipynb)
 
 Ao abrir no Google Colab, clique em **Ambiente de execução → Executar tudo** (`Ctrl + F9`).
 
